@@ -1,0 +1,6 @@
+<form method="POST">
+    {% csrf_token %}
+    <p>"{{ post.title }}" 글을 정말 삭제할까요?</p>
+    <button type="submit">확인</button>
+    <a href="{% url 'post_list' %}">취소</a>
+</form>
