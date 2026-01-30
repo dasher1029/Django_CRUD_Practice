@@ -1,0 +1,14 @@
+# Python 관련
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+
+# Django 관련
+db.sqlite3
+.env
+media/
+
+# IDE 관련
+.vscode/
+.idea/
